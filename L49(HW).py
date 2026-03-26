@@ -1,0 +1,45 @@
+print("Different reading ways of a file\n")
+
+print("I. Reading all contents from the file: ")
+f1 = open('outer_file.txt', 'r')
+print(f1.read())
+f1.close()
+print("\n")
+
+print("II. Reading specific characters from the file: ")
+f1 = open('outer_file.txt', 'r')
+print(f1.read(8))
+f1.close()
+print("\n")
+
+print("III. Reading the first line from the file: ")
+f1 = open('outer_file.txt', 'r')
+print(f1.readline())
+f1.close()
+print("\n")
+
+print("IV. Reading mutiple lines from the file: ")
+f1 = open('outer_file.txt', 'r')
+print(f"➢ {f1.readline()} \n")
+print(f"➢ {f1.readline()} \n")
+print(f"➢ {f1.readline()} \n")
+print(f"➢ {f1.readline()} \n")
+print(f"➢ {f1.readline()} \n")
+f1.close()
+print("\n")
+
+print("V. Reading all the lines from the file: ")
+f1 = open('outer_file.txt', 'r')
+print(f1.readlines())
+f1.close()
+print("\n")
+
+print("VI. Performing operations on the file using loops: ")
+f = open('outer_file.txt', 'r')
+f1 = open('outer_file_2.txt', 'w')
+
+for x in f:
+    f1.write(x)
+f.close()
+f1.close()
+print("\n")
